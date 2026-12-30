@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn vague project requests in English, Hindi, Marathi, or Hinglish into clear, editable project briefs with verified quotes and prioritised client questions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
