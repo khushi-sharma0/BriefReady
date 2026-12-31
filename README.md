@@ -1,20 +1,53 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# BriefReady
 
-# Run and deploy your AI Studio app
+Turns a messy client request into a clear, editable project brief.
 
-This contains everything you need to run your app locally.
+**Live site:** https://brief-ready-ruddy.vercel.app  
+**Demo video:** https://youtu.be/07cHiUw5d8c
 
-View your app in AI Studio: https://ai.studio/apps/e1dc0281-06a4-4062-9c14-248e783faa31
+## Problem
+Freelancers and small teams often get vague requests by chat or email. Guessing the missing pages, features, content or deadline leads to mismatched expectations.
 
-## Run Locally
+## Features
+- Paste text, record a voice note, or upload a text or audio file (up to 5 MB)
+- Points labelled **Confirmed**, **Unclear** or **Missing**, with the client's quotes
+- Editable brief, checklist and prioritised client questions
+- Translation, copy and PDF download
+- Polite reply when a deadline cannot be met
+- Google sign-in or guest mode
 
-**Prerequisites:**  Node.js
+## Workflow
+Add request → Analyse → Review labels → Edit → Send questions → Export
 
+## Tech stack
+React, TypeScript, Vite, Express, Google Gemini API, Firebase Authentication, Vercel
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run locally
+1. `npm install`
+2. Create `.env` and add `GEMINI_API_KEY=your_key`
+3. `npm run dev`
+
+## Privacy and responsible design
+- The Gemini key stays on the server.
+- Inputs are processed by Google and may be reviewed. Do not enter private information.
+- AI output can be wrong. Check the brief before sending it.
+
+## Known limitations
+- The hourly AI usage limit is held in server memory and can reset.
+
+## Future scope
+- More Indian languages and everyday slang
+- Brief updates from client replies
+- Brief history and team review
+
+## AI tools used
+Google AI Studio, Google Gemini API, Claude (deployment fixes and documentation)
+
+## Team DataDivas
+CodePulse India Hackathon, Round 2. **Leader:** Salomi Pereira
+
+| Member | Leads | Supports |
+|---|---|---|
+| Salomi Pereira | Frontend, design | Voice input, testing, research |
+| Khushi Sharma | AI (prompts, labelling, quote checks), research | Backend, documentation |
+| Blyth Dsouza | Backend, documentation | AI, design, testing |
